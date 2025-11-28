@@ -1,7 +1,10 @@
-const prompt = require('prompt-sync')({ sigint: true });
-let nomes = ["João","Larissa","Ana","Carlos"];
+let nomes = ["João", "Larissa", "Ana", "Carlos"];
 
+const resultado = nomes.find(n => n === "Ana");
 
-const resultado = nomes.filter(n => n === "Ana");
-console.log(resultado)
+if (resultado) {
+    console.log(resultado);
+} else {
+    console.log('Nome não encontrado');
+}
 
